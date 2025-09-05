@@ -1,0 +1,27 @@
+{ 
+    "title": "BIODATA SANTRI",
+    "total": 24,
+    "status_santri": true,
+    "status_lulus": false,
+    "pelajaran": ["MTK", "ARABIC", "B.INDO", "IT"],
+    "surah": [
+        {
+            "NO": 1,
+            "NAMA": "Al-fatihah",
+            "AYAT": 7,
+            "TURUN": "makkah"
+        },
+        {
+            "NO": 2,
+            "NAMA": "Al-baqarah",
+            "AYAT": 286,
+            "TURUN": "madinah"
+        },
+        {
+            "NO": 3,
+            "NAMA": "Al-imron",
+            "AYAT": "200",
+            "TURUN": "makkah"
+        }    
+    ]
+}           
